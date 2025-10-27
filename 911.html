@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="icon" href="https://cdn.freebiesupply.com/logos/large/2x/porsche-4-logo-png-transparent.png" type="image/x-icon">
+</head>
+<style>
+    .body{
+          font-family: 'Porsche Next', 'Helvetica Neue', sans-serif;
+    }
+      .logo{
+        justify-self: center;
+    }
+    .page{
+        display: flex;
+       padding: 0;
+    }
+   
+    
+.filter-container {
+  width: 280px;
+  background-color: #f7f7f7;
+  padding: 20px 25px;
+  border-radius: 10px;
+}
+
+.filter-container h1 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  font-weight: 700;
+}
+
+.filter-section h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.radio {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.radio input {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border: 2px solid #777;
+  border-radius: 50%;
+  margin-right: 10px;
+  position: relative;
+}
+
+.radio input:checked {
+  border: 6px solid #000;
+}
+
+.radio span {
+  display: inline-block;
+}
+
+.count {
+  color: #555;
+}
+
+.accordion {
+  margin-top: 25px;
+}
+
+.accordion-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #ccc;
+  padding: 15px 0;
+  font-weight: 500;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.accordion-item span {
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+    .main{
+        margin-top: 10vh;
+        margin-left: 20px;
+    }
+
+.car-card {
+  background: #fff;
+  border-radius: 15px;
+  padding: 30px 35px;
+  width: 50vh;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  position: relative;
+  text-align: left;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.car-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+}
+.fuel-type {
+  position: absolute;
+  top: 20px;
+  left: 25px;
+  background: #f2f2f2;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #444;
+}
+
+.car-image {
+  display: block;
+  width: 100%;
+  margin-top: 35px;
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: 24px;
+  margin: 0;
+}
+
+.price {
+  font-size: 14px;
+  color: #666;
+  margin-top: 5px;
+}
+
+.specs {
+  margin: 30px 0;
+}
+
+.specs div {
+  margin-bottom: 18px;
+}
+
+.specs h3 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.specs h3 span {
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.specs p {
+  color: #777;
+  font-size: 13.5px;
+  margin-top: 3px;
+}
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.btn {
+  flex: 1;
+  font-size: 15px;
+  padding: 12px 0;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn.primary {
+  background: #000;
+  color: #fff;
+  border: none;
+}
+
+.btn.primary:hover {
+  background: #333;
+}
+
+.btn.secondary {
+  background: transparent;
+  border: 2px solid #000;
+  color: #000;
+}
+
+.btn.secondary:hover {
+  background: #000;
+  color: #fff;
+}
+.carinfo{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4vw;
+}
+
+.footer {
+  background-color: #0d0d0d;
+  color: #fff;
+  padding: 50px 8vw;
+  font-size: 15px;
+}
+
+.footer-top {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.region {
+  font-size: 15px;
+}
+
+.region .flag {
+  width: 35px;
+  height: 35px;
+  margin-right: 8px;
+  border-radius: 20px;
+  vertical-align: middle;
+}
+
+.region .change {
+  color: #fff;
+  text-decoration: underline;
+  margin-left: 5px;
+}
+
+.footer-sections {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.footer-sections h4 {
+  font-weight: 600;
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.footer-sections p {
+  margin: 5px 0 20px;
+  color: #ccc;
+}
+
+.btn {
+    width: 30vw;
+  background-color: none;
+  color: #000000;
+  border: 2px solid white;
+  padding: 12px 35px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #6c6c6c;
+}
+
+.social-icons {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.icon {
+  width: 40px;
+  height: 40px;
+  background-color: #fff;
+  color: #000;
+  border: none;
+  border-radius: 6px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.icon:hover {
+  background-color: #e0e0e0;
+}
+
+.footer-links {
+  display: flex;
+  gap: 80px;
+  flex-wrap: wrap;
+  margin-top: 50px;
+}
+
+.footer-links .column h4 {
+  font-weight: 600;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  color: #ccc;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #333;
+  margin: 30px 0;
+}
+
+.footer-bottom {
+  font-size: 13px;
+  color: #aaa;
+  line-height: 1.6;
+}
+
+.footer-bottom a {
+  color: #aaa;
+  text-decoration: none;
+}
+
+.footer-bottom a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+
+</style>
+<body>
+     <div class="logo"><img src="https://getdrawings.com/vectors/porsche-logo-vector-29.png" alt="" style="top: 10px;bottom: 45%; height: 5vh; width: 15vw;" ></div><br>
+<div class="page">
+     <div class="left">
+         <div class="filter-container">
+    <h1>Model overview</h1>
+
+    <div class="filter-section">
+      <h3>Models</h3>
+
+      <label class="radio">
+        <input type="radio" name="model" checked>
+        <span>All <span class="count">(20)</span></span>
+      </label>
+
+      <label class="radio">
+        <input type="radio" name="model">
+        <span>911 <span class="count">(4)</span></span>
+      </label>
+
+      <label class="radio">
+        <input type="radio" name="model">
+        <span>Taycan <span class="count">(4)</span></span>
+      </label>
+
+      <label class="radio">
+        <input type="radio" name="model">
+        <span>Panamera <span class="count">(2)</span></span>
+      </label>
+
+      <label class="radio">
+        <input type="radio" name="model">
+        <span>Macan <span class="count">(4)</span></span>
+      </label>
+
+      <label class="radio">
+        <input type="radio" name="model">
+        <span>Cayenne <span class="count">(6)</span></span>
+      </label>
+    </div>
+
+    <div class="accordion">
+      <div class="accordion-item">Body Design <span>+</span></div>
+      <div class="accordion-item">Seats <span>+</span></div>
+      <div class="accordion-item">Drive <span>+</span></div>
+      <div class="accordion-item">Fueltype <span>+</span></div>
+    </div>
+  </div>
+
+     </div>
+
+     <div class="main">
+        <div class="heading" style="font-size: 4vh;">911 Carrera Models</div>
+
+   <div class="carinfo">    
+  <div class="car-card">
+    <span class="fuel-type">Gasoline</span>
+    <img src="https://a.storyblok.com/f/285489813253582/5000x1485/41d2be3f2b/model-9921b2-2026-side-shot_06e74d820bdb4ff0a9521482138c2d3c.png/m/900x267/smart/filters:format(avif)" class="car-image">
+    
+    <h2>911 Carrera</h2>
+    <p class="price">From ₹1,99,84,000.00 incl. VAT</p>
+
+    <div class="specs">
+      <div>
+        <h3>4.1 <span>s</span></h3>
+        <p>Acceleration 0 - 100 km/h</p>
+      </div>
+
+      <div>
+        <h3>290 kW / 394 PS</h3>
+        <p>Power (kW) / Power (PS)</p>
+      </div>
+
+      <div>
+        <h3>294 km/h</h3>
+        <p>Top speed</p>
+      </div>
+    </div>
+
+    <div class="buttons">
+      <button class="btn primary">Select model</button>
+      <button class="btn secondary">Compare</button>
+    </div>
+  </div>
+        
+  <div class="car-card">
+    <span class="fuel-type">Gasoline</span>
+    <img src="https://a.storyblok.com/f/285489813253582/5000x1485/41d4f9f265/model-992442-2026-side-shot_3612ff93b5064b8d826a0f545c88b5d6.png/m/900x267/smart/filters:format(avif)" class="car-image">
+    
+    <h2>911 Carrera 4 GTS</h2>
+    <p class="price">From ₹2,77,84,000.00 incl. VAT</p>
+
+    <div class="specs">
+      <div>
+        <h3>3.0 <span>s</span></h3>
+        <p>Acceleration 0 - 100 km/h with sport chrono Package</p>
+      </div>
+
+      <div>
+        <h3>398 kW / 541 PS</h3>
+        <p>Power (kW) / Power (PS)</p>
+      </div>
+
+      <div>
+        <h3>312 km/h</h3>
+        <p>Top speed</p>
+      </div>
+    </div>
+
+    <div class="buttons">
+      <button class="btn primary">Select model</button>
+      <button class="btn secondary">Compare</button>
+    </div>
+  </div>
+        
+  <div class="car-card">
+    <span class="fuel-type">Gasoline</span>
+    <img src="https://a.storyblok.com/f/285489813253582/5000x1485/094b7f618d/model-992470-2025-side-shot_de0c7b3325b843e1ac7948770655dad5.png/m/900x267/smart/filters:format(avif)" class="car-image">
+    
+    <h2>911 Carrera</h2>
+    <p class="price">From ₹1,99,84,000.00 incl. VAT</p>
+
+    <div class="specs">
+      <div>
+        <h3>4.1 <span>s</span></h3>
+        <p>Acceleration 0 - 100 km/h</p>
+      </div>
+
+      <div>
+        <h3>290 kW / 394 PS</h3>
+        <p>Power (kW) / Power (PS)</p>
+      </div>
+
+      <div>
+        <h3>294 km/h</h3>
+        <p>Top speed</p>
+      </div>
+    </div>
+
+    <div class="buttons">
+      <button class="btn primary">Select model</button>
+      <button class="btn secondary">Compare</button>
+    </div>
+  </div>
+
+  </div> 
+   <div class="heading" style="font-size: 4vh; margin-top:5vh ; margin-bottom: 5vh;"><b>911 Carrera Models</b></div>
+           
+  <div class="car-card">
+    <span class="fuel-type">Gasoline</span>
+    <img src="https://a.storyblok.com/f/285489813253582/5000x1485/0c6bed536c/model-992452-side-shot.png/m/900x267/smart/filters:format(avif)" class="car-image">
+    
+    <h2>911 Turbo S</h2>
+    <!-- <p class="price">From ₹1,99,84,000.00 incl. VAT</p> -->
+
+    <div class="specs">
+      <div>
+        <h3>2.5 <span>s</span></h3>
+        <p>Acceleration 0 - 100 km/h  with sport chrono Package</p>
+      </div>
+
+      <div>
+        <h3>523 kW / 711 PS</h3>
+        <p>Power (kW) / Power (PS)</p>
+      </div>
+
+      <div>
+        <h3>322 km/h</h3>
+        <p>Top speed</p>
+      </div>
+    </div>
+
+    <div class="buttons">
+      <button class="btn primary">Select model</button>
+      <button class="btn secondary">Compare</button>
+    </div>
+  </div>
+
+  </div> 
+
+     </div>
+     </div>
+     
+ <footer class="footer">
+  <div class="footer-top">
+    <div class="region">
+      <h4>Current Region / Language</h4>
+      <p><img src="https://flagcdn.com/in.svg" alt="India Flag" class="flag"> India / English <a href="#" class="change">Change</a></p>
+    </div>
+
+    <div class="footer-sections">
+      <div class="newsletter">
+        <h4>Newsletter</h4>
+        <p>Latest news directly in your inbox</p>
+        <button class="btn">Subscribe</button>
+      </div>
+
+      <div class="contact">
+        <h4>Contact</h4>
+        <p>Do you have any questions?</p>
+        <button class="btn">Get in touch</button>
+      </div>
+
+      <div class="social">
+        <h4>Social Media</h4>
+        <p>Get in touch with us via social media.</p>
+        <div class="social-icons">
+          <button class="icon">f</button>
+          <button class="icon">i</button>
+          <button class="icon">p</button>
+          <button class="icon">▶</button>
+          <button class="icon">𝕏</button>
+          <button class="icon">in</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-links">
+    <div class="column">
+      <h4>Company</h4>
+      <p><a href="#">Career</a></p>
+      <p><a href="#">Compliance</a></p>
+      <p><a href="#">Newsroom & Press</a></p>
+    </div>
+    <div class="column">
+      <h4>&nbsp;</h4>
+      <p><a href="#">Global Partnership Council</a></p>
+      <p><a href="#">Sustainability</a></p>
+    </div>
+  </div>
+
+  <hr>
+
+  <div class="footer-bottom">
+    <p>© 2025 Porsche India – SKODA AUTO Volkswagen India Private Limited – India.
+      <a href="#">Legal Notice</a> ·
+      <a href="#">Cookie Policy</a> ·
+      <a href="#">Privacy Policy</a> ·
+      <a href="#">Corporate Governance</a> ·
+      <a href="#">Open Source Software Notice</a> ·
+      <a href="#">Whistleblower System</a>.
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>

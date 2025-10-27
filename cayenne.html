@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="icon" href="https://cdn.freebiesupply.com/logos/large/2x/porsche-4-logo-png-transparent.png" type="image/x-icon">
+</head>
+<style>
+    .logo{
+        justify-self: center;
+    }
+    .hero{
+        justify-content: center;
+    }
+    .name{
+        justify-self: center;
+    }
+    .name img{
+       opacity: 0.2;
+    }
+    .maincar{
+        justify-self: center;
+    }
+    .maincar img{
+        height: 40vh;
+        width: 65vw;
+    }
+    .cate{
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+    }
+    .info{
+        margin: 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        justify-self: center;
+    }
+    .caye{
+        font-size: 8vh;
+    }
+    .info button{
+       margin: 10px;
+       margin-left: 50px;
+    }
+    .buttons{
+        margin: 5vh;
+        justify-self: center;
+    }
+    .buttons button{
+         gap: 15px;
+        height: 8vh;
+        width: 13vw;
+        margin-left: 8px;
+        background-color: white;
+        color: black;
+        transition: 0.2s ease-in;
+    }
+    .buttons button:hover{
+        background-color: rgb(0, 0, 0);
+        color: white;
+    }
+    .info2{
+        justify-self: center;
+        text-align: center;
+        width: 50vw;
+        font-size: 2.2vh;
+        font-weight: lighter;
+        color: rgb(106, 106, 106);
+        margin-bottom: 10vh;
+    }
+
+.performance-section {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-left: 10vh;
+  background-color: #fff;
+  overflow-x: hidden; 
+}
+
+.performance-content {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+.performance-text {
+  flex: 1;
+  min-width: 300px;
+}
+
+.spec {
+  margin-bottom: 40px;
+}
+
+.spec h1 {
+  font-size: 64px;
+  font-weight: 500;
+  margin: 0;
+  line-height: 1.1;
+}
+
+.unit {
+  font-size: 22px;
+  font-weight: 400;
+  margin-left: 6px;
+}
+
+.spec p {
+  color: #555;
+  font-size: 15px;
+  margin-top: 8px;
+  letter-spacing: 0.3px;
+}
+
+.tech-btn {
+  margin-top: 20px;
+  padding: 15px 40px;
+  font-size: 16px;
+  background: transparent;
+  border: 1.5px solid #000;
+  border-radius: 6px;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.3s ease;
+}
+
+.tech-btn:hover {
+  background-color: #000;
+  color: #fff;
+}
+
+.car-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 320px;
+}
+
+.car-image img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  display: block;
+}
+
+.footer {
+  background-color: #0d0d0d;
+  color: #fff;
+  padding: 50px 8vw;
+  font-size: 15px;
+}
+
+.footer-top {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.region {
+  font-size: 15px;
+}
+
+.region .flag {
+  width: 35px;
+  height: 35px;
+  margin-right: 8px;
+  border-radius: 20px;
+  vertical-align: middle;
+}
+
+.region .change {
+  color: #fff;
+  text-decoration: underline;
+  margin-left: 5px;
+}
+
+.footer-sections {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.footer-sections h4 {
+  font-weight: 600;
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.footer-sections p {
+  margin: 5px 0 20px;
+  color: #ccc;
+}
+
+.btn {
+    width: 30vw;
+  background-color: none;
+  color: #000000;
+  border: 2px solid white;
+  padding: 12px 35px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #6c6c6c;
+}
+
+.social-icons {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.icon {
+  width: 40px;
+  height: 40px;
+  background-color: #fff;
+  color: #000;
+  border: none;
+  border-radius: 6px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.icon:hover {
+  background-color: #e0e0e0;
+}
+
+.footer-links {
+  display: flex;
+  gap: 80px;
+  flex-wrap: wrap;
+  margin-top: 50px;
+}
+
+.footer-links .column h4 {
+  font-weight: 600;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  color: #ccc;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #333;
+  margin: 30px 0;
+}
+
+.footer-bottom {
+  font-size: 13px;
+  color: #aaa;
+  line-height: 1.6;
+}
+
+.footer-bottom a {
+  color: #aaa;
+  text-decoration: none;
+}
+
+.footer-bottom a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+
+
+</style>
+<body>
+    <div class="logo"><img src="https://getdrawings.com/vectors/porsche-logo-vector-29.png" alt="" style="top: 10px;bottom: 45%; height: 5vh; width: 15vw;" ></div><br><hr>
+    <div class="hero">
+        <div class="name"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Logo_Porsche_Cayenne_Text.svg/855px-Logo_Porsche_Cayenne_Text.svg.png" alt=""></div>
+
+        <div class="maincar"><img src="https://images-porsche.imgix.net/-/media/CD4764533C824EF4AFD953F2CA0537A9_4DF7E0D5F2F8424F8BA2FB06447A4EB4_CY24J5BIX0010-cayenne-side?w=1400&q=45&crop=faces%2Centropy%2Cedges&auto=format" alt=""></div>
+    </div>
+    <div class="cate">
+        <p><u>SUV</u></p>
+        <p>Coupé</p>
+    </div>
+    <div class="info">
+        <div class="caye">Cayenne</div>
+        <div><button>Gasoline</button></div>
+        <div style="font-size: 3vh;"><b>From ₹1,38,69,000.00 incl. VAT1</b></div>
+    </div>
+
+    <div class="buttons">
+        <button class="dark">Change Model</button>
+        <button>Configure</button>
+        <button>Find new or used</button>
+    </div>
+    <div class="info2">1 Any Manufacturer's Suggested Retail Price including Value Added Tax (MSRP incl. VAT) listed is for informational purposes only and excludes transportation fees, taxes (except for those stipulated otherwise), license, title, optional or regionally required equipment. In particular, the MSRP incl. VAT is exclusive the additional consumption tax as required by the Notice regarding the Additional Levy of Consumption Tax on Super-luxury Cars, issued by the Ministry of Finance and State Administration of Taxation and effective from 1 December 2016. The MSRP may be adjusted due to the VAT rate change effective from 1 April 2019 as required by the Public Announcement Concerning Relevant Policies on Continuing VAT Reform. Please consult with authorized dealers for specific pricing information.</div>
+
+    <section class="performance-section">
+  <div class="performance-content">
+    <div class="performance-text">
+      <div class="spec">
+        <h1>6.0<span class="unit">s</span></h1>
+        <p>Acceleration 0 - 100 km/h</p>
+      </div>
+
+      <div class="spec">
+        <h1>260<span class="unit">kW</span> / 353<span class="unit">PS</span></h1>
+        <p>Power (kW)/Power (PS)</p>
+      </div>
+
+      <div class="spec">
+        <h1>248<span class="unit">km/h</span></h1>
+        <p>Top speed</p>
+      </div>
+
+      <button class="tech-btn">View all technical details</button>
+    </div>
+
+    <div class="car-image">
+      <img src="https://images-porsche.imgix.net/-/media/EE94DECAE29C4005967F7984342120BC_C8514960D46A48269324CD75875A5CAA_cayenne-front?w=598&q=45&dpr=2&auto=format" alt="Porsche Cayenne">
+    </div>
+  </div>
+</section>
+
+ <footer class="footer">
+  <div class="footer-top">
+    <div class="region">
+      <h4>Current Region / Language</h4>
+      <p><img src="https://flagcdn.com/in.svg" alt="India Flag" class="flag"> India / English <a href="#" class="change">Change</a></p>
+    </div>
+
+    <div class="footer-sections">
+      <div class="newsletter">
+        <h4>Newsletter</h4>
+        <p>Latest news directly in your inbox</p>
+        <button class="btn">Subscribe</button>
+      </div>
+
+      <div class="contact">
+        <h4>Contact</h4>
+        <p>Do you have any questions?</p>
+        <button class="btn">Get in touch</button>
+      </div>
+
+      <div class="social">
+        <h4>Social Media</h4>
+        <p>Get in touch with us via social media.</p>
+        <div class="social-icons">
+          <button class="icon">f</button>
+          <button class="icon">i</button>
+          <button class="icon">p</button>
+          <button class="icon">▶</button>
+          <button class="icon">𝕏</button>
+          <button class="icon">in</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-links">
+    <div class="column">
+      <h4>Company</h4>
+      <p><a href="#">Career</a></p>
+      <p><a href="#">Compliance</a></p>
+      <p><a href="#">Newsroom & Press</a></p>
+    </div>
+    <div class="column">
+      <h4>&nbsp;</h4>
+      <p><a href="#">Global Partnership Council</a></p>
+      <p><a href="#">Sustainability</a></p>
+    </div>
+  </div>
+
+  <hr>
+
+  <div class="footer-bottom">
+    <p>© 2025 Porsche India – SKODA AUTO Volkswagen India Private Limited – India.
+      <a href="#">Legal Notice</a>
+      <a href="#">Cookie Policy</a> 
+      <a href="#">Privacy Policy</a> 
+      <a href="#">Corporate Governance</a>
+      <a href="#">Open Source Software Notice</a>
+      <a href="#">Whistleblower System</a>
+    </p>
+  </div>
+</footer>
+
+
+</body>
+</html>

@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="icon" href="https://cdn.freebiesupply.com/logos/large/2x/porsche-4-logo-png-transparent.png" type="image/x-icon">
+
+
+</head>
+
+
+<style>
+  
+  body{
+    background-color: black;
+  }
+    .hero {
+  position: relative;
+  height: 100vh; 
+  overflow: hidden;
+}
+
+ 
+.video-background {
+  position: absolute;       
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: -1;            
+}
+
+.video-background video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;      
+}
+.content {
+  position: absolute;
+  z-index: 1;            
+  color: white;
+  text-align: left;
+  top: 60vh;
+  left: 7vw;
+  font-size: 5vh;
+  font-family: 'Porsche Next', sans-serif;
+}
+
+.btn {
+    font-size: 3vh;
+  padding: 12px 28px;
+  background: rgba(255,255,255,0.2);
+  border: 1px solid white;
+  border-radius: 4px;
+  color: white;
+  text-decoration: none;
+  backdrop-filter: blur(6px);
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: rgba(255,255,255,0.4);
+}
+.types{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 9vh;
+    margin-bottom: 9vh;
+}
+
+.types-img {
+  position: relative;     
+ overflow: hidden;
+}
+.types-img img{
+
+    height: 30vh;
+    width: 22vw;
+    border-radius: 20px;
+    margin-left: 30px;
+    transition: 0.6s;
+}
+
+.img-text {
+  position: absolute;
+  bottom: 40px;           
+  left: 50px;         
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  font-family: 'Porsche Next', sans-serif;
+  text-shadow: 0 2px 10px rgba(0,0,0,0.8);
+  opacity: 0.9;
+}
+
+.types-img:hover img {
+  transform: scale(1.05);
+  filter: brightness(70%);
+}
+
+.types-img:hover .img-text {
+  opacity: 1;
+}
+.cars{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.c-names{
+  position: relative;
+  overflow: hidden;
+}
+.c-names img{
+  height: 75vh;
+  width: 40vw;
+  padding: 20px;
+  object-fit: cover;
+  border-radius: 2vw;
+  transition: width 0.5s ease, transform 0.5s ease;
+}
+.c-names img:hover{
+  width: 50vw;
+}
+.car-text {
+  position: absolute;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: white;
+  /* background: rgba(0, 0, 0, 0.5); */
+  padding: 10px 20px;
+  border-radius: 10px;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  font-family: 'Porsche Next', sans-serif;
+  text-align: left;
+  font-size: 1rem;
+  width: 80%;
+}
+
+.c-names:hover .car-text {
+  opacity: 1;
+}
+.car-text button{
+  margin-bottom: 20px;
+  gap: 20px;
+}
+.find{
+  display: flex;
+  justify-self: center;
+  height: 46vh;
+  width: 70vw;
+  margin: 100px;
+  border: 2px solid white;
+ 
+}
+.find-text{
+  color: white;
+  text-align: left;
+  padding-left: 20px;
+}
+.find-text button{
+  height: 8vh;
+  width: 12vw;
+  border: 2px solid white;
+  background-color:rgb(0, 0, 0);
+  color: rgb(255, 255, 255);
+  transition: 0.5 ease-in-out;
+}
+.find-text button:hover{
+background-color: white;
+color: black;
+background-color: 2px solid black;
+}
+.find-img img{
+  object-fit: cover;
+  height: 46vh;
+  /* width: 50%; */
+}
+
+
+.footer {
+  background-color: #0d0d0d;
+  color: #fff;
+  padding: 50px 8vw;
+  font-size: 15px;
+}
+
+.footer-top {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.region {
+  font-size: 15px;
+}
+
+.region .flag {
+  width: 35px;
+  height: 35px;
+  margin-right: 8px;
+  border-radius: 20px;
+  vertical-align: middle;
+}
+
+.region .change {
+  color: #fff;
+  text-decoration: underline;
+  margin-left: 5px;
+}
+
+.footer-sections {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.footer-sections h4 {
+  font-weight: 600;
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.footer-sections p {
+  margin: 5px 0 20px;
+  color: #ccc;
+}
+
+.btn {
+  background-color: none;
+  color: #ffffff;
+  border: 2px solid white;
+  padding: 12px 35px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #6c6c6c;
+}
+
+.social-icons {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.icon {
+  width: 40px;
+  height: 40px;
+  background-color: #fff;
+  color: #000;
+  border: none;
+  border-radius: 6px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.icon:hover {
+  background-color: #e0e0e0;
+}
+
+.footer-links {
+  display: flex;
+  gap: 80px;
+  flex-wrap: wrap;
+  margin-top: 50px;
+}
+
+.footer-links .column h4 {
+  font-weight: 600;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  color: #ccc;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #333;
+  margin: 30px 0;
+}
+
+.footer-bottom {
+  font-size: 13px;
+  color: #aaa;
+  line-height: 1.6;
+}
+
+.footer-bottom a {
+  color: #aaa;
+  text-decoration: none;
+}
+
+.footer-bottom a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+
+</style>
+
+<body>
+   <img src="Screenshot 2025-10-27 185046.png" style="top: 10px;bottom: 45%; height: 5vh; width: 10vw;" alt="">
+    <section class="hero"></section>
+     <div class="video-background">
+  <video autoplay muted loop playsinline>
+    <source src="The new Cayenne Turbo E-Hybrid Coupé with GT Package： create unforgettable experiences.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+</div>
+
+<div class="content">
+  <h1>Porsche Cayenne.</h1>
+  <a href="cayenne.html" class="btn">Discover More</a>
+</div>
+</section>
+
+<section class="types">
+    <div class="types-img"><img src="https://a.storyblok.com/f/338913/3840x2880/9cb0f564b9/04-macan-electric.jpg/m/600x450/filters:format(webp):quality(80)" alt="">
+     <div class="img-text">Macan Electric</div>
+    </div>
+
+    <div class="types-img"><img src="https://a.storyblok.com/f/338913/3840x2160/9c14ed17d0/panamera-g3-ii-gts.jpg/m/600x450/filters:format(webp):quality(80)" alt="">
+     <div class="img-text">Panamera GTS</div>
+    </div>
+    
+    <div class="types-img"><img src="https://a.storyblok.com/f/338913/3840x2880/5e4161c0be/03-j1.jpg/m/600x450/filters:format(webp):quality(80)" alt="">
+     <div class="img-text">Taycan J1</div>
+    </div>
+</section>
+
+<div class="cars">
+  <a href="./911.html"><div class="c-names"><img src="https://hips.hearstapps.com/hmg-prod/images/2018-porsche-911-turbo-s-1545239421.jpg" alt="">
+  <div class="car-text"><button>Gasoline</button><br> Iconic sports car with rear engine: 2 doors, 2+2 seats.</div></a>
+  </div>
+
+  <div class="c-names"><img src="https://www.turbo.fr/sites/default/files/2021-11/02%20Porsche%20718%20Cayman%20GT4%20RS%202021.jpeg" alt="">
+  <div class="car-text"><button>Gasoline</button><br>Precise mid-engine sports car: 2 doors, 2 seats.</div>
+</div>
+
+  <div class="c-names"><img src="https://cdn.motor1.com/images/mgl/JOx46K/s1/2025-porsche-taycan.jpg" alt="">
+  <div class="car-text"><button>Gasoline</button><br>Electric sports car: 4 doors, 4/5 seats.</div>
+  </div>
+
+  <div class="c-names"><img src="https://images.hindustantimes.com/auto/img/2024/07/19/original/2025_Porsche_Panamera_GTS_2_1721374987146.jpg" alt="">
+  <div class="car-text"><button>Gasoline</button><br>Luxury sedan with a high level of comfort: 4 doors, 4 seats.</div>
+  </div>
+
+  <div class="c-names"><img src="https://s1.cdn.autoevolution.com/images/gallery/PORSCHE-Macan-GTS-5537_8.jpeg" alt="">
+  <div class="car-text"><button>Gasoline</button><br>Sporty compact SUV: 4 doors, 5 seats.</div>
+  </div>
+
+  <div class="c-names"><img src="https://motorweek.org/wp-content/uploads/2024/06/2025-porsche-cayenne-gts.jpg" alt="">
+  <div class="car-text"><button>Gasoline</button><button>Electric</button><br>Sporty compact SUV: 4 doors, 5 seats.</div>
+  </div>
+</div>
+
+<div class="find">
+  <div class="find-text"><h1>Find your new or pre-owned Porsche.</h1><br>
+  A Porsche is as individual as its owner. It is always an expression of one’s own personality. We help you find your personal dream vehicle from authorised Porsche Centres. <br><br>
+<button>Find your Porsche</button></div>
+  <div class="find-img"><img src="https://a.storyblok.com/f/338913/1200x900/b5b140e94d/4-3_porsche_finder.jpg/m/1196x897/filters:format(webp):quality(45)" alt=""></div>
+</div>
+
+ <footer class="footer">
+  <div class="footer-top">
+    <div class="region">
+      <h4>Current Region / Language</h4>
+      <p><img src="https://flagcdn.com/in.svg" alt="India Flag" class="flag"> India / English <a href="#" class="change">Change</a></p>
+    </div>
+
+    <div class="footer-sections">
+      <div class="newsletter">
+        <h4>Newsletter</h4>
+        <p>Latest news directly in your inbox</p>
+        <button class="btn">Subscribe</button>
+      </div>
+
+      <div class="contact">
+        <h4>Contact</h4>
+        <p>Do you have any questions?</p>
+        <button class="btn">Get in touch</button>
+      </div>
+
+      <div class="social">
+        <h4>Social Media</h4>
+        <p>Get in touch with us via social media.</p>
+        <div class="social-icons">
+          <button class="icon">f</button>
+          <button class="icon">i</button>
+          <button class="icon">p</button>
+          <button class="icon">▶</button>
+          <button class="icon">𝕏</button>
+          <button class="icon">in</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-links">
+    <div class="column">
+      <h4>Company</h4>
+      <p><a href="#">Career</a></p>
+      <p><a href="#">Compliance</a></p>
+      <p><a href="#">Newsroom & Press</a></p>
+    </div>
+    <div class="column">
+      <h4>&nbsp;</h4>
+      <p><a href="#">Global Partnership Council</a></p>
+      <p><a href="#">Sustainability</a></p>
+    </div>
+  </div>
+
+  <hr>
+
+  <div class="footer-bottom">
+    <p>© 2025 Porsche India – SKODA AUTO Volkswagen India Private Limited – India.
+      <a href="#">Legal Notice</a> ·
+      <a href="#">Cookie Policy</a> ·
+      <a href="#">Privacy Policy</a> ·
+      <a href="#">Corporate Governance</a> ·
+      <a href="#">Open Source Software Notice</a> ·
+      <a href="#">Whistleblower System</a>.
+    </p>
+  </div>
+</footer>
+
+
+</body>
+</html>
